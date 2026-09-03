@@ -13,10 +13,13 @@ uglyURLs = false
 [params]
   description = "nerdhirn helps small teams make IT easier with automation, friendly technical support, efficient computing environments, and scalable problem solving."
   author = "Brandon B"
+  authorFullName = "Brandon Buchanan"
   businessName = "nerdhirn"
   businessLegalName = "nerdhirn.tech"
   tagline = "Managed IT automation and friendly technical support"
   contactUrl = "https://cal.com/brandonb.tech"
+  profileUrl = "https://www.linkedin.com/in/willjasen"
+  serviceArea = "Johnson City and Northeast Tennessee, with remote support available"
   keywords = [
     "managed IT support",
     "IT automation",

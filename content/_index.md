@@ -36,7 +36,7 @@ IT isn’t just about servers and networking, it’s about the people who use it
 
 #### Let's meet
 
-[schedule a meeting](https://cal.com/brandonb.tech)
+[about Brandon](/about/) · [schedule a meeting](https://cal.com/brandonb.tech)
 
 
 <!-- Start of brandonb Zendesk Widget script -->

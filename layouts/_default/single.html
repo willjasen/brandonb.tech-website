@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    {{ partial "layout/head" . }}
+    <link rel="stylesheet" href="{{ "stylesheets/about.css" | relURL }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="{{ .Site.Home.RelPermalink }}">nerdhirn <span aria-hidden="true">🤓🧠</span></a>
+      <a class="presentation-link" href="{{ .Site.Home.RelPermalink }}">View presentation</a>
+    </header>
+    <main>
+      <article>
+        {{ .Content }}
+      </article>
+    </main>
+  </body>
+</html>

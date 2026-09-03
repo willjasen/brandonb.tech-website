@@ -28,6 +28,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 {{- if .IsHome }}
 {{- $contactPoint := dict "@type" "ContactPoint" "url" .Site.Params.contactUrl "contactType" "sales and support" -}}
-{{- $service := dict "@context" "https://schema.org" "@type" "ProfessionalService" "name" .Site.Params.businessName "legalName" .Site.Params.businessLegalName "url" .Site.BaseURL "description" $description "slogan" .Site.Params.tagline "areaServed" "United States" "knowsAbout" .Site.Params.keywords "contactPoint" $contactPoint -}}
-<script type="application/ld+json">{{ $service | jsonify | safeJS }}</script>
+{{- $founder := dict "@type" "Person" "name" .Site.Params.authorFullName "url" ("about/" | absURL) "sameAs" (slice .Site.Params.profileUrl) -}}
+{{- $website := dict "@type" "WebSite" "@id" (printf "%s#website" .Site.BaseURL) "name" .Site.Params.businessName "url" .Site.BaseURL -}}
+{{- $service := dict "@type" "ProfessionalService" "@id" (printf "%s#business" .Site.BaseURL) "name" .Site.Params.businessName "url" .Site.BaseURL "description" $description "slogan" .Site.Params.tagline "areaServed" .Site.Params.serviceArea "knowsAbout" .Site.Params.keywords "contactPoint" $contactPoint "founder" $founder -}}
+{{- $graph := dict "@context" "https://schema.org" "@graph" (slice $website $service) -}}
+<script type="application/ld+json">{{ $graph | jsonify | safeJS }}</script>
+{{- else if eq .RelPermalink "/about/" }}
+{{- $person := dict "@context" "https://schema.org" "@type" "Person" "name" .Site.Params.authorFullName "url" .Permalink "worksFor" (dict "@type" "Organization" "name" .Site.Params.businessName "url" .Site.BaseURL) "sameAs" (slice .Site.Params.profileUrl) "knowsAbout" .Site.Params.keywords -}}
+<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
 {{- end }}

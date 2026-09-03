@@ -11,5 +11,12 @@
 		
 		
 			<atom:link href="https://nerdhirn.tech/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>About Brandon Buchanan</title>
+				<link>https://nerdhirn.tech/about/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://nerdhirn.tech/about/</guid>
+				<description>&lt;h1 id=&#34;about-brandon&#34;&gt;About Brandon&lt;/h1&gt;&#xA;&lt;p&gt;I’m Brandon Buchanan, the person behind &lt;strong&gt;nerdhirn&lt;/strong&gt;. I help small teams make their technology easier to use, support, and improve.&lt;/p&gt;&#xA;&lt;p&gt;My approach starts with the people using the technology. A computing environment should be dependable and understandable, and it should create more time for the work that matters. I use practical automation to remove repetitive work, responsive support to solve immediate problems, and what we learn from each issue to prevent it from happening again.&lt;/p&gt;</description>
+			</item>
 	</channel>
 </rss>
