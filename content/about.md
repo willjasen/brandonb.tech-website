@@ -19,4 +19,4 @@ My approach starts with the people using the technology. A computing environment
 
 nerdhirn serves Johnson City and Northeast Tennessee, with remote support available.
 
-[Return to the presentation](/) · [Schedule a meeting](https://cal.com/brandonb.tech) · [Connect on LinkedIn](https://www.linkedin.com/in/willjasen)
+[Return to the presentation](/) · [Schedule a meeting](https://me.nerdhirn.tech) · [Connect on LinkedIn](https://www.linkedin.com/in/willjasen)
